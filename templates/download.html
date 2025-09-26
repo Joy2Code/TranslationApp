@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Download Translation</title>
+</head>
+<body>
+    <h2>Translation Complete!</h2>
+    <p>Your translated file is ready:</p>
+    <a href="{{ url_for('download_file', filename=filename) }}">Download {{ filename }}</a>
+</body>
+</html>
