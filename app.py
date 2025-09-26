@@ -79,4 +79,6 @@ def download_file(filename):
 
 if __name__ == "__main__":
     print("🚀 Flask app is starting... V3.1 ")
-    app.run(debug=True)
+    #app.run(debug=True)
+    port = int(os.environ.get("PORT", 10000))
+    app.run(host="0.0.0.0", port=port, debug=True)
